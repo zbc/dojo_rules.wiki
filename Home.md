@@ -1,3 +1,3 @@
 Welcome to the dojo_rules wiki!
 
-Here is the link to [deadlyvipers organization](https://github.com/deadlyvipers)
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
